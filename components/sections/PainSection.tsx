@@ -57,7 +57,7 @@ export function PainSection() {
               borderColor="#E8C882"
             />
             <h2 className="text-6xl sm:text-7xl lg:text-8xl font-bold text-forest leading-tight text-center relative z-10">
-              Sound familiar?
+              Sounds familiar?
             </h2>
           </BlurFade>
 
