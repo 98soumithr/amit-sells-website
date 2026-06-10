@@ -1,26 +1,58 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Brand Palette */
+  --color-forest: #1A3C34;
+  --color-forest-dark: #0F2620;
+  --color-sand: #E8C882;
+  --color-linen: #FAF6EE;
+  --color-linen-deep: #F0EBE0;
+  --color-charcoal: #1C1C1C;
+  --color-muted: #6B7280;
+  --color-border: #E5E0D5;
+
+  /* Typography */
+  --font-display: var(--font-plus-jakarta-sans);
+  --font-body: var(--font-inter);
+
+  /* Light mode */
+  --background: var(--color-linen);
+  --foreground: var(--color-charcoal);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-forest: #1A3C34;
+  --color-forest-dark: #0F2620;
+  --color-sand: #E8C882;
+  --color-linen: #FAF6EE;
+  --color-linen-deep: #F0EBE0;
+  --color-charcoal: #1C1C1C;
+  --color-muted: #6B7280;
+  --color-border: #E5E0D5;
+
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-plus-jakarta-sans);
+
+  --animate-ripple: ripple 2s ease calc(var(--i, 0) * 0.2s) infinite;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@keyframes ripple {
+  0%, 100% {
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(0.9);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer base {
+  h1, h2, h3 {
+    font-family: var(--font-plus-jakarta-sans);
+    font-weight: 700;
+  }
+
+  body {
+    @apply bg-linen text-charcoal;
+    font-family: var(--font-inter);
+  }
 }
