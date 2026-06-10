@@ -32,7 +32,7 @@ export function Hero() {
 
         {/* H1 */}
         <BlurFade delay={0.2} className="mb-8">
-          <h1 className="text-6xl sm:text-7xl lg:text-8xl xl:text-9xl font-bold leading-tight max-w-5xl">
+          <h1 className="text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-bold leading-tight max-w-5xl">
             <span className="font-light text-linen block">Your leads</span>
             <span className="font-bold text-linen block">aren't closing.</span>
           </h1>
@@ -40,7 +40,7 @@ export function Hero() {
 
         {/* Subheading */}
         <BlurFade delay={0.3} className="mb-10">
-          <p className="text-xl sm:text-2xl max-w-3xl text-linen/80">
+          <p className="text-lg sm:text-xl max-w-3xl text-linen/80">
             100+ founders scaled 300%+ without taking a single sales call.
           </p>
         </BlurFade>
